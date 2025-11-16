@@ -12,7 +12,7 @@ const app = express();
 const loginLimiter = app.use(
   rateLimit({
     windowMs: 20 * 60 * 1000, 
-    max: 5,
+    max: 10,
     message: "Too many requests, try again later",
   })
 );
